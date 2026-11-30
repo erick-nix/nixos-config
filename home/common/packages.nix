@@ -35,12 +35,16 @@
     nmap
     imv
     openssl
-    ouch-rar
     usbutils
     exiftool
     smartmontools
     e2fsprogs
     strace
+
+    ## Extractors
+    unzip
+    unrar-free
+    p7zip
 
     ## Downloaders
     yt-dlp

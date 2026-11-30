@@ -25,7 +25,7 @@ lib.mkIf (hostname == "desktop") {
   services = {
     mako = {
       settings = {
-        output = "DP-1";
+        output = "HDMI-A-1";
       };
     };
   };
@@ -38,11 +38,11 @@ lib.mkIf (hostname == "desktop") {
       workspaceOutputAssign = [
         {
           workspace = "1";
-          output = "HDMI-A-1";
+          output = "DP-1";
         }
         {
           workspace = "10";
-          output = "DP-1";
+          output = "HDMI-A-1";
         }
       ];
 
@@ -52,19 +52,17 @@ lib.mkIf (hostname == "desktop") {
           background = "${../../../../desktop/assets/wallpaper.webp} fill";
         };
 
-        "HDMI-A-1" = {
+        "DP-1" = {
           mode = "1920x1080@74.973Hz";
-          position = "1080 840";
+          position = "1080 980";
         };
 
-        "DP-1" = {
+        "HDMI-A-1" = {
           mode = "1920x1080@74.973Hz";
           position = "0 0";
           transform = "270";
         };
       };
-
-      focus.newWindow = "none";
 
       startup = lib.mkOptionDefault [
         # KDE Connect

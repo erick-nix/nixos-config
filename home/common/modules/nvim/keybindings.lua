@@ -20,6 +20,7 @@ vim.keymap.set("n", "go", "<C-o>", { desc = "Go back" })
 vim.keymap.set("n", "<A-o>", "<C-^>", { desc = "Go to previous file" })
 
 vim.keymap.set("n", "<leader>lf", "<cmd>lua vim.lsp.buf.format()<CR>", { desc = "Format file" })
+vim.keymap.set("n", "<leader>lh", "<cmd>lua vim.lsp.buf.hover()<CR>", { desc = "Open description" })
 vim.keymap.set("n", "<leader>ld", "<cmd>lua vim.diagnostic.open_float()<CR>", { desc = "Open diagnostics" })
 
 vim.keymap.set("n", "<leader>e", "<cmd>Oil<CR>", { desc = "Open parent dir" })

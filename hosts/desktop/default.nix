@@ -14,6 +14,7 @@ in
     modules = [
       ../../common
       ../../common/modules/sway-desktop.nix
+      ../../common/modules/nas.nix
       ../../common/modules/calendar.nix
       # ../../common/modules/ddcutil.nix
       ../../common/modules/work.nix

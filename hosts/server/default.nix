@@ -22,6 +22,7 @@ in
     modules = [
       ../../common
       ../../common/modules/gnome-desktop.nix
+      ../../common/modules/nas.nix
       ../../common/modules/ddcutil.nix
       ./configuration.nix
     ];

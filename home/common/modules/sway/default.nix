@@ -51,6 +51,10 @@
           xkb_layout = "br";
           xkb_variant = "abnt2";
         };
+
+        "type:pointer" = {
+          scroll_factor = "1.3";
+        };
       };
 
       window.commands = [

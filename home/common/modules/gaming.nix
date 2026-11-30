@@ -15,6 +15,7 @@ lib.mkIf (hostname == "laptop" || hostname == "desktop") {
     pkgsUnstable.sgdboop
     vkbasalt
     lgogdownloader
+    innoextract
     # Simple tool for input event debugging
     evtest
 

@@ -7,6 +7,9 @@
 {
   wayland.windowManager.sway.config = {
     keybindings = lib.mkOptionDefault {
+      "Super_L" = "nop";
+      "Super_R" = "nop";
+
       "Mod4+Return" = "exec ghostty";
       "Mod4+l" = "exec librewolf";
 

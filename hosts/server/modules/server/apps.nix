@@ -7,6 +7,12 @@
 }:
 
 {
+  # Allow access to nas
+  users.users = {
+    immich.extraGroups = [ "users" ];
+    navidrome.extraGroups = [ "users" ];
+  };
+
   services = {
     caddy = {
       virtualHosts = {
@@ -67,8 +73,9 @@
       port = 8001;
       host = "0.0.0.0";
       openFirewall = true;
-      package = pkgsUnstable.immich;
+      mediaLocation = "/mnt/nas/Media/Photos/immich";
       accelerationDevices = [ "/dev/dri/renderD128" ];
+      package = pkgsUnstable.immich;
     };
 
     # Forgejo
@@ -149,7 +156,7 @@
       settings = {
         Address = "0.0.0.0";
         Port = 8008;
-        MusicFolder = "/srv/media/Musics";
+        MusicFolder = "/mnt/nas/Media/Musics";
       };
     };
 
