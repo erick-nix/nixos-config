@@ -2,6 +2,11 @@
 
 {
   services = {
+    xserver.xkb = {
+      layout = "br";
+      variant = "thinkpad";
+    };
+
     # ThinkFan
     thinkfan = {
       enable = true;

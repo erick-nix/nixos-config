@@ -9,8 +9,7 @@
     ./jellyfin.nix
     ./romm.nix
     ./invidious.nix
-    ./protonvpn.nix
     ./cameras.nix
-    ./minecraft-server.nix
+    # ./minecraft-server.nix
   ];
 }

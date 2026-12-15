@@ -19,6 +19,10 @@ let
 in
 
 {
+  environment.sessionVariables = {
+    GTK_IM_MODULE = "simple";
+  };
+
   services = {
     greetd = {
       enable = true;

@@ -22,9 +22,6 @@ in
         "cam.${domain}".extraConfig = ''
           reverse_proxy 127.0.0.1:1984
         '';
-        "frigate.${domain}".extraConfig = ''
-          reverse_proxy 127.0.0.1:8022
-        '';
       };
     };
 
@@ -37,44 +34,5 @@ in
         ];
       };
     };
-
-    frigate = {
-      enable = true;
-      hostname = "frigate.${domain}";
-
-      settings = {
-        go2rtc.streams.front_door = [
-          "rtsp://{RTSP_USER}:{RTSP_PASSWORD}@192.168.1.2:554/onvif1"
-        ];
-
-        cameras.front_door = {
-          ffmpeg.inputs = [
-            {
-              path = "rtsp://127.0.0.1:8554/front_door";
-              input_args = "preset-rtsp-restream";
-              roles = [
-                "detect"
-                "record"
-              ];
-            }
-          ];
-
-          record = {
-            enabled = true;
-            retain.days = 5;
-            alerts.retain.days = 14;
-          };
-
-          objects.filters.person.threshold = 0.8;
-        };
-      };
-    };
-
-    nginx.virtualHosts."frigate.${domain}".listen = [
-      {
-        addr = "127.0.0.1";
-        port = 8022;
-      }
-    ];
   };
 }

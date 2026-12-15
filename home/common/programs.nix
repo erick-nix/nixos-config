@@ -2,8 +2,6 @@
 
 {
   programs = {
-    vscodium.enable = true;
-
     git = {
       enable = true;
       settings = {
@@ -40,7 +38,7 @@
         ll = "ls -l";
         la = "ls -la";
         n = "nvim .";
-        nr = "cd /etc/nixos && sudo env HOME=$HOME XDG_STATE_HOME=/root/.local/state XDG_CACHE_HOME=/root/.cache DISPLAY=$DISPLAY XAUTHORITY=$XAUTHORITY WAYLAND_DISPLAY=$WAYLAND_DISPLAY XDG_RUNTIME_DIR=$XDG_RUNTIME_DIR nvim .";
+        nr = "cd ~/.etc/nixos && nvim .";
         b = "bluetui";
         y = "yazi";
         notes = "cd ${homeDir}/data/notes && nvim .";

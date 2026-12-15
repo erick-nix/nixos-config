@@ -2,7 +2,6 @@
 
 {
   config,
-  pkgsUnstable,
   ...
 }:
 
@@ -20,7 +19,6 @@
       open = true;
       modesetting.enable = true;
       powerManagement.enable = false;
-      package = pkgsUnstable.linuxPackages_latest.nvidiaPackages.latest;
     };
 
     # Used for scanning with the printer
@@ -50,14 +48,23 @@
   };
 
   boot = {
-    kernelPackages = pkgsUnstable.linuxPackages_latest;
+    loader.grub.device = "nodev";
+
+    # Enable sensors
     kernelModules = [
+      "coretemp"
+      "k10temp"
       "nct6775"
       "v4l2loopback"
     ];
+
+    # Supported filesystems
+    supportedFilesystems = [ "btrfs" ];
+
     extraModulePackages = with config.boot.kernelPackages; [
       v4l2loopback
     ];
+
     extraModprobeConfig = ''
       options v4l2loopback devices=1 video_nr=1 card_label="OBS Cam" exclusive_caps=1
     '';

@@ -17,6 +17,19 @@
     defaultLocale = lib.mkForce "pt_BR.UTF-8";
   };
 
+  boot = {
+    loader.grub.device = "nodev";
+
+    # Enable sensors
+    kernelModules = [
+      "coretemp"
+      "k10temp"
+    ];
+
+    # Supported filesystems
+    supportedFilesystems = [ "btrfs" ];
+  };
+
   # Allow git and nh to run without sudo, it is useful for the nrremote command.
   security.sudo.extraRules = [
     {

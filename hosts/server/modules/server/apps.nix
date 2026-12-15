@@ -40,12 +40,8 @@
           reverse_proxy 127.0.0.1:8006
         '';
 
-        "traccar.${domain}".extraConfig = ''
-          reverse_proxy 127.0.0.1:8007
-        '';
-
         "navidrome.${domain}".extraConfig = ''
-          reverse_proxy 127.0.0.1:8008
+          reverse_proxy 127.0.0.1:8007
         '';
 
         "syncthing.${domain}".extraConfig = ''
@@ -139,23 +135,12 @@
       port = 8006;
     };
 
-    # Traccar
-    traccar = {
-      enable = true;
-      settings = {
-        web.port = "8007";
-
-        # Only android (5055)
-        protocols.enable = "osmand";
-      };
-    };
-
     navidrome = {
       enable = true;
       openFirewall = true;
       settings = {
         Address = "0.0.0.0";
-        Port = 8008;
+        Port = 8007;
         MusicFolder = "/mnt/nas/Media/Musics";
       };
     };

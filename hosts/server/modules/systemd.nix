@@ -6,14 +6,8 @@
       suspend.enable = false;
       hibernate.enable = false;
       hybrid-sleep.enable = false;
+      sleep.enable = false;
     };
-
-    # Set permissions for the srv folder
-    # sudo systemd-tmpfiles --create
-    tmpfiles.rules = [
-      "d /srv/media 2775 root media - -"
-      "d /srv/media/Downloads 2775 root media - -"
-    ];
 
     services.idle-session-killer = {
       description = "Terminate idle user sessions after 30 minutes";

@@ -6,12 +6,6 @@
     ./modules
   ];
 
-  environment = {
-    variables = {
-      RUSTICL_ENABLE = "radeonsi";
-    };
-  };
-
   # Main user
   users.users.${username} = {
     home = homeDir;

@@ -7,8 +7,21 @@
 }:
 
 lib.mkIf (hostname == "laptop" || hostname == "desktop") {
-  programs.mangohud = {
-    enable = true;
+  programs = {
+    mangohud = {
+      enable = true;
+    };
+
+    lutris = {
+      enable = true;
+      extraPackages = with pkgs; [
+        mangohud
+        winetricks
+        gamescope
+        gamemode
+        umu-launcher
+      ];
+    };
   };
 
   home.packages = with pkgs; [

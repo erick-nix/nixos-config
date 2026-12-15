@@ -13,13 +13,14 @@ in
 
     modules = [
       ../../common
-      ../../common/modules/sway-desktop.nix
+      ../../common/modules/desktop-sway.nix
       ../../common/modules/nas.nix
       ../../common/modules/calendar.nix
-      # ../../common/modules/ddcutil.nix
+      ../../common/modules/ddcutil.nix
       ../../common/modules/work.nix
       ../../common/modules/themes.nix
       ../../common/modules/discord.nix
+      ../../common/modules/syncthing.nix
       ./configuration.nix
     ];
   };

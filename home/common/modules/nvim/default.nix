@@ -8,7 +8,6 @@
 
     extraPackages = with pkgs; [
       ripgrep
-      luaPackages.tree-sitter-cli
 
       # LSP
       # https://github.com/neovim/nvim-lspconfig/blob/master/doc/configs.md
@@ -19,10 +18,11 @@
       ruff
       pyright
 
-      # HTML
+      # Web
       prettier
       vscode-langservers-extracted
       tailwindcss-language-server
+      typescript-language-server
     ];
 
     plugins = with pkgs.vimPlugins; [

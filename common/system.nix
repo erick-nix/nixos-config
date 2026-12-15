@@ -52,12 +52,10 @@
   boot = {
     # Bootloader configuration, enable GRUB
     loader = {
-      systemd-boot.enable = false;
       grub = {
         enable = true;
         useOSProber = true;
         efiSupport = true;
-        device = "nodev";
         configurationLimit = 3;
       };
       efi = {
@@ -65,15 +63,6 @@
         efiSysMountPoint = "/boot";
       };
     };
-
-    # Enable sensors
-    kernelModules = [
-      "coretemp"
-      "k10temp"
-    ];
-
-    # Supported filesystems
-    supportedFilesystems = [ "btrfs" ];
 
     tmp.cleanOnBoot = true;
   };

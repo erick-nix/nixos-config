@@ -11,11 +11,10 @@
     audacity
     onlyoffice-desktopeditors
     papers
-    refine
     upscayl
     resources
     vlc
-    handbrake
+    qbittorrent
     cascadia-code
     adwaita-fonts
     nerd-fonts.arimo

@@ -1,4 +1,4 @@
-vim.lsp.enable({ 'nixd', 'lua_ls', 'ruff', 'pyright', 'html', 'cssls', 'tailwindcss' })
+vim.lsp.enable({ 'nixd', 'lua_ls', 'ruff', 'pyright', 'html', 'cssls', 'tailwindcss', 'ts_ls' })
 
 vim.lsp.config('lua_ls', {
   settings = {

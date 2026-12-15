@@ -164,11 +164,6 @@ in
                         icon = "si:syncthing";
                       }
                       {
-                        title = "Traccar";
-                        url = "https://traccar.${domain}";
-                        icon = "si:traccar";
-                      }
-                      {
                         title = "Navidrome";
                         url = "https://navidrome.${domain}";
                         icon = "sh:navidrome-light";

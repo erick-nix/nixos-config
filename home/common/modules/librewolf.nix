@@ -1,15 +1,30 @@
 { pkgs, lib, ... }:
 
 {
-  xdg.mimeApps = {
-    enable = true;
+  xdg = {
+    mimeApps = {
+      enable = true;
 
-    defaultApplications = {
-      "application/pdf" = [ "librewolf.desktop" ];
-      "text/html" = [ "librewolf.desktop" ];
-      "application/xhtml+xml" = [ "librewolf.desktop" ];
-      "x-scheme-handler/http" = [ "librewolf.desktop" ];
-      "x-scheme-handler/https" = [ "librewolf.desktop" ];
+      defaultApplications = {
+        "application/pdf" = [ "librewolf.desktop" ];
+        "text/html" = [ "librewolf.desktop" ];
+        "application/xhtml+xml" = [ "librewolf.desktop" ];
+        "x-scheme-handler/http" = [ "librewolf.desktop" ];
+        "x-scheme-handler/https" = [ "librewolf.desktop" ];
+      };
+    };
+
+    desktopEntries.librewolf-off = {
+      name = "LibreWolf (noProtection)";
+      genericName = "Web Browser";
+      comment = "LibreWolf no protection";
+      exec = "${pkgs.librewolf}/bin/librewolf --new-instance -P noProtection";
+      icon = "librewolf";
+      categories = [
+        "Network"
+        "WebBrowser"
+      ];
+      terminal = false;
     };
   };
 
@@ -95,7 +110,7 @@
       };
 
       # Separate profile launched only via the "LibreWolf (noVPN)" .desktop entry
-      profiles.novpn = {
+      profiles.noProtection = {
         id = 1;
         isDefault = false;
         settings = {

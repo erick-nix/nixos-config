@@ -11,6 +11,5 @@
     gimp
     inkscape
     pear-desktop
-    qbittorrent
   ];
 }

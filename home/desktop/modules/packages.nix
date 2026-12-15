@@ -10,7 +10,7 @@
     tor-browser
     proton-vpn
     chromium
-    qbittorrent
+    handbrake
     pear-desktop
   ];
 }

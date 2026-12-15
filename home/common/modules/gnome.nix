@@ -1,9 +1,14 @@
 {
   homeDir,
+  pkgs,
   ...
 }:
 
 {
+  home.packages = with pkgs; [
+    refine
+  ];
+
   dconf.settings = {
     # Wallpaper and avatar
     "org/gnome/desktop/background" = {

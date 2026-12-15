@@ -7,13 +7,6 @@
 
 {
   services = {
-    xserver = {
-      xkb = {
-        layout = "br";
-        variant = "abnt2";
-      };
-    };
-
     openssh = {
       enable = true;
 
@@ -25,7 +18,6 @@
       };
     };
 
-    # To update the BIOS and other things
     fwupd.enable = true;
 
     flatpak = {
@@ -44,24 +36,14 @@
       enable = true;
       pulse.enable = true;
       alsa.enable = true;
-
-      extraConfig.pipewire."92-low-latency" = {
-        "context.properties" = {
-          "default.clock.rate" = 48000;
-          "default.clock.quantum" = 256;
-          "default.clock.min-quantum" = 128;
-          "default.clock.max-quantum" = 512;
-        };
-      };
     };
 
     avahi = {
       enable = true;
       nssmdns4 = false;
-      publish = {
-        enable = true;
-        addresses = true;
-        userServices = true;
+      settings.publish = {
+        publish-addresses = true;
+        disable-publishing = false;
       };
       openFirewall = true;
     };

@@ -26,7 +26,6 @@ in
     ./services.nix
     ./system.nix
     ./systemd.nix
-    ./modules/syncthing.nix
     ./modules/tailscale.nix
     ./modules/gaming.nix
   ];

@@ -40,6 +40,7 @@
       gnomeExtensions.quick-settings-audio-panel
       gnomeExtensions.alphabetical-app-grid
       gnomeExtensions.hide-accessibility-menu
+      gnomeExtensions.brightness-control-using-ddcutil
     ];
 
     gnome.excludePackages = with pkgs; [

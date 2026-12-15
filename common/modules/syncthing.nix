@@ -135,13 +135,17 @@ in
     };
   };
 
-  systemd.tmpfiles.rules =
-    lib.optionals (!isServer) [
-      "r ${path}/.stignore"
-      "C ${path}/.stignore 0644 ${username} users - ${builtins.toFile "stignore" stignoreText}"
-    ]
-    ++ lib.optionals isServer [
-      "r /srv/romm/library/roms/.stignore"
-      "C /srv/romm/library/roms/.stignore 0644 ${username} users - ${builtins.toFile "stignore" romsIgnoreText}"
-    ];
+  systemd = {
+    services."syncthing-init".serviceConfig.TimeoutStartSec = "30s";
+
+    tmpfiles.rules =
+      lib.optionals (!isServer) [
+        "r ${path}/.stignore"
+        "C ${path}/.stignore 0644 ${username} users - ${builtins.toFile "stignore" stignoreText}"
+      ]
+      ++ lib.optionals isServer [
+        "r /srv/romm/library/roms/.stignore"
+        "C /srv/romm/library/roms/.stignore 0644 ${username} users - ${builtins.toFile "stignore" romsIgnoreText}"
+      ];
+  };
 }

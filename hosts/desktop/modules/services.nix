@@ -4,6 +4,13 @@
 
 {
   services = {
+    xserver = {
+      xkb = {
+        layout = "br";
+        variant = "abnt2";
+      };
+    };
+
     # Sunshine
     sunshine = {
       enable = true;

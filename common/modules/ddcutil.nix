@@ -1,16 +1,11 @@
-{ pkgs, ... }:
+{ pkgs, username, ... }:
 
 {
-  hardware = {
-    # Enable I2C for ddcutil
-    i2c.enable = true;
-  };
+  hardware.i2c.enable = true;
 
-  environment = {
-    systemPackages = with pkgs; [
-      ddcutil
-      pkgs.ddcutil-service
-      gnomeExtensions.brightness-control-using-ddcutil
-    ];
-  };
+  environment.systemPackages = with pkgs; [
+    ddcutil
+  ];
+
+  users.users.${username}.extraGroups = [ "i2c" ];
 }
