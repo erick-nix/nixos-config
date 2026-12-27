@@ -46,6 +46,7 @@
         useOSProber = true;
         efiSupport = true;
         configurationLimit = 3;
+        splashImage = null;
       };
       efi = {
         canTouchEfiVariables = true;

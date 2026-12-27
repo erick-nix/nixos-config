@@ -102,7 +102,6 @@
         mainBar = {
           layer = "top";
           position = "bottom";
-          height = 30;
           spacing = 6;
 
           modules-left = [

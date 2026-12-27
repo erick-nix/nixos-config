@@ -11,7 +11,11 @@
   };
 
   boot = {
-    loader.grub.device = "nodev";
+    loader.grub = {
+      device = "nodev";
+      gfxmodeEfi = "1024x768";
+      gfxmodeBios = "1024x768";
+    };
 
     # Enable sensors
     kernelModules = [

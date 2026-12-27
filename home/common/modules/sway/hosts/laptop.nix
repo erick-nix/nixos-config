@@ -46,6 +46,7 @@ lib.mkIf (hostname == "laptop") {
   };
 
   programs.waybar.settings.mainBar = {
+    height = 36;
     modules-right = [
       "network"
       "disk#root"

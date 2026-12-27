@@ -6,29 +6,23 @@
   ...
 }:
 
-let
-  swayConfig = pkgs.writeText "greetd-sway-config" ''
-    # `-l` activates layer-shell mode. Notice that `swaymsg exit` will run after gtkgreet.
-    exec "${pkgs.gtkgreet}/bin/gtkgreet -l -s ${pkgs.gnome-themes-extra}/share/themes/Adwaita-dark/gtk-3.0/gtk.css; swaymsg exit"
-    bindsym Mod4+shift+e exec swaynag \
-      -t warning \
-      -m 'What do you want to do?' \
-      -b 'Poweroff' 'systemctl poweroff' \
-      -b 'Reboot' 'systemctl reboot'
-  '';
-in
-
 {
   environment.sessionVariables = {
     GTK_IM_MODULE = "simple";
   };
 
+  programs.sway.enable = true;
+
   services = {
-    greetd = {
-      enable = true;
-      settings = {
-        default_session = {
-          command = "${pkgs.sway}/bin/sway --config ${swayConfig}";
+    displayManager = {
+      defaultSession = "sway";
+
+      ly = {
+        enable = true;
+        x11Support = false;
+        settings = {
+          session_log = "";
+          allow_empty_password = false;
         };
       };
     };
