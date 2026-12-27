@@ -21,20 +21,6 @@
       powerManagement.enable = false;
     };
 
-    # Used for scanning with the printer
-    sane = {
-      enable = true;
-      brscan4 = {
-        enable = true;
-        netDevices = {
-          home = {
-            model = "DCP-1610NW";
-            ip = "192.168.1.5";
-          };
-        };
-      };
-    };
-
     graphics = {
       enable = true;
       enable32Bit = true;

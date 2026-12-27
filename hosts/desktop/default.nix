@@ -15,6 +15,7 @@ in
       ../../common
       ../../common/modules/desktop-sway.nix
       ../../common/modules/nas.nix
+      ../../common/modules/printer.nix
       ../../common/modules/calendar.nix
       ../../common/modules/ddcutil.nix
       ../../common/modules/work.nix

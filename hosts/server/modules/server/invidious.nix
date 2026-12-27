@@ -31,6 +31,7 @@
 
         default_user_preferences = {
           save_player_pos = true;
+          related_videos = false;
           feed_menu = [
             "Subscriptions"
           ];

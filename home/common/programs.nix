@@ -9,6 +9,11 @@
       };
     };
 
+    nh = {
+      enable = true;
+      flake = "/home/erick-nix/.etc/nixos";
+    };
+
     direnv = {
       enable = true;
       silent = true;

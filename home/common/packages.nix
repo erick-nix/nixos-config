@@ -20,7 +20,6 @@
     nerd-fonts.arimo
 
     # Nix
-    nh
     nix-output-monitor
 
     # Terminal

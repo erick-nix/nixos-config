@@ -37,17 +37,6 @@
     useXkbConfig = true;
   };
 
-  fonts = {
-    fontconfig = {
-      enable = true;
-      defaultFonts = {
-        sansSerif = [ "Adwaita Sans" ];
-        serif = [ "Adwaita Serif" ];
-        monospace = [ "Cascadia Code" ];
-      };
-    };
-  };
-
   # Bootloader, kernel modules, and filesystem support
   boot = {
     # Bootloader configuration, enable GRUB

@@ -23,6 +23,7 @@ in
       ../../common
       ../../common/modules/desktop-gnome.nix
       ../../common/modules/nas.nix
+      ../../common/modules/printer.nix
       ../../common/modules/ddcutil.nix
       ../../common/modules/syncthing.nix
       ./configuration.nix

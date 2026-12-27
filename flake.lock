@@ -39,6 +39,26 @@
         "type": "github"
       }
     },
+    "metrolist": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798241537,
+        "narHash": "sha256-HXeBuLBy2vPVzm/LAh4vavmb5GzJ9R3UVb8SDzSAXYM=",
+        "owner": "MetrolistGroup",
+        "repo": "Metrolist",
+        "rev": "b68efa733ad3ffbe653f0eb998466b4b22ee77a6",
+        "type": "github"
+      },
+      "original": {
+        "owner": "MetrolistGroup",
+        "repo": "Metrolist",
+        "type": "github"
+      }
+    },
     "nix-index-database": {
       "inputs": {
         "nixpkgs": [
@@ -110,6 +130,7 @@
       "inputs": {
         "flake-parts": "flake-parts",
         "home-manager": "home-manager",
+        "metrolist": "metrolist",
         "nix-index-database": "nix-index-database",
         "nixpkgs": "nixpkgs",
         "nixpkgs-unstable": "nixpkgs-unstable",

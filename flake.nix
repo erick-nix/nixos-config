@@ -11,9 +11,11 @@
     sops-nix.url = "github:Mic92/sops-nix";
     flake-parts.url = "github:hercules-ci/flake-parts";
     nix-index-database.url = "github:nix-community/nix-index-database";
+    metrolist.url = "github:MetrolistGroup/Metrolist";
 
     sops-nix.inputs.nixpkgs.follows = "nixpkgs";
     nix-index-database.inputs.nixpkgs.follows = "nixpkgs";
+    metrolist.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs =
